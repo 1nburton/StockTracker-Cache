@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:25:21.997Z",
+  "generatedAt": "2026-12-01T19:00:43.796Z",
   "graduated": [
     "STRV",
     "LYCA",
@@ -7,6 +7,20 @@
     "ANDR"
   ],
   "pipeline": [
+    {
+      "ticker": "NIMU",
+      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "exchange": "NYSE",
+      "sector": "Defense",
+      "status": "S-1/A filed 2026-12-01",
+      "description": "",
+      "investors": [],
+      "competitors": [],
+      "valLow": 0.1,
+      "valHigh": 0.5,
+      "prob": 55,
+      "window": "TBD"
+    },
     {
       "ticker": "LIS",
       "company": "LIS Technologies",
@@ -97,11 +111,8 @@
       "exchange": "NYSE",
       "sector": "—",
       "status": "S-1/A filed 2026-11-12",
-      "description": "Firefly Aerospace, Inc. (Firefly) is an American aerospace firm based in Cedar Park, Texas. Firefly small- and medium-lift launch vehicles for commercial launches to orbit. Firefly's stated purpose is to increase access to space, similar to other private spaceflight companies.",
-      "investors": [
-        "Committee on Foreign Investment in the United States",
-        "Northrop Grumman Space Systems Group"
-      ],
+      "description": "The Firefly, sometimes referred to as the Firefly EV, is a battery electric supermini car produced by Chinese manufacturer Nio since 2025. It is the first vehicle under the Firefly brand.",
+      "investors": [],
       "competitors": [],
       "valLow": 0.1,
       "valHigh": 0.5,
@@ -179,20 +190,6 @@
       "window": "TBD"
     },
     {
-      "ticker": "NIMU",
-      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
-      "exchange": "NYSE",
-      "sector": "Defense",
-      "status": "S-1/A filed 2026-11-05",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
       "ticker": "SOBR",
       "company": "SOBR Safe",
       "exchange": "NYSE",
@@ -240,20 +237,6 @@
       "exchange": "NYSE",
       "sector": "Pharmaceuticals",
       "status": "S-1/A filed 2026-10-27",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "EAXR",
-      "company": "Ealixir",
-      "exchange": "NYSE",
-      "sector": "Software",
-      "status": "S-1/A filed 2026-10-21",
       "description": "",
       "investors": [],
       "competitors": [],
