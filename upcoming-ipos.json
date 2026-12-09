@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:07:04.284Z",
+  "generatedAt": "2026-12-09T14:36:15.899Z",
   "graduated": [
     "STRV",
     "LYCA",
@@ -8,11 +8,11 @@
   ],
   "pipeline": [
     {
-      "ticker": "LOGC",
-      "company": "ContextLogic Holdings",
+      "ticker": "LSTM",
+      "company": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS",
       "exchange": "NYSE",
       "sector": "—",
-      "status": "S-1/A filed 2026-12-07",
+      "status": "S-1/A filed 2026-12-08",
       "description": "",
       "investors": [],
       "competitors": [],
@@ -22,11 +22,11 @@
       "window": "TBD"
     },
     {
-      "ticker": "LSTM",
-      "company": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS",
+      "ticker": "LOGC",
+      "company": "ContextLogic Holdings",
       "exchange": "NYSE",
       "sector": "—",
-      "status": "S-1/A filed 2026-12-04",
+      "status": "S-1/A filed 2026-12-07",
       "description": "",
       "investors": [],
       "competitors": [],
@@ -139,8 +139,11 @@
       "exchange": "NYSE",
       "sector": "—",
       "status": "S-1/A filed 2026-11-12",
-      "description": "The Firefly, sometimes referred to as the Firefly EV, is a battery electric supermini car produced by Chinese manufacturer Nio since 2025. It is the first vehicle under the Firefly brand.",
-      "investors": [],
+      "description": "Firefly Aerospace, Inc. (Firefly) is an American aerospace firm based in Cedar Park, Texas. Firefly small- and medium-lift launch vehicles for commercial launches to orbit. Firefly's stated purpose is to increase access to space, similar to other private spaceflight companies.",
+      "investors": [
+        "Committee on Foreign Investment in the United States",
+        "Northrop Grumman Space Systems Group"
+      ],
       "competitors": [],
       "valLow": 0.1,
       "valHigh": 0.5,
