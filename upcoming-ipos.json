@@ -1,14 +1,27 @@
 {
-  "generatedAt": "2026-12-11T17:57:11.532Z",
+  "generatedAt": "2026-12-12T16:50:07.014Z",
   "graduated": [
     "STRV",
     "LYCA",
     "VVVV",
     "ANDR",
-    "COHR",
-    "CALM"
+    "BOLT"
   ],
   "pipeline": [
+    {
+      "ticker": "ABGC",
+      "company": "American Barrick Gold",
+      "exchange": "NYSE",
+      "sector": "Mining",
+      "status": "S-1/A filed 2026-12-11",
+      "description": "",
+      "investors": [],
+      "competitors": [],
+      "valLow": 0.1,
+      "valHigh": 0.5,
+      "prob": 55,
+      "window": "TBD"
+    },
     {
       "ticker": "LSTM",
       "company": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS",
@@ -253,20 +266,6 @@
       "exchange": "NYSE",
       "sector": "Pharmaceuticals",
       "status": "S-1/A filed 2026-10-29",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "RGNA",
-      "company": "Regenlab USA",
-      "exchange": "NYSE",
-      "sector": "Pharmaceuticals",
-      "status": "S-1/A filed 2026-10-27",
       "description": "",
       "investors": [],
       "competitors": [],
