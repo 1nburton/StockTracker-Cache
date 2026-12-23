@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:46:04.707Z",
+  "generatedAt": "2026-12-23T08:38:33.302Z",
   "graduated": [
     "STRV",
     "LYCA",
@@ -220,48 +220,6 @@
     {
       "ticker": "SWA",
       "company": "Simwon America",
-      "exchange": "NYSE",
-      "sector": "—",
-      "status": "S-1/A filed 2026-11-06",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "SEQC",
-      "company": "SeeQC",
-      "exchange": "NYSE",
-      "sector": "Technology Services",
-      "status": "S-1/A filed 2026-11-06",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "HFG",
-      "company": "Hometown Financial Group, Inc./MD",
-      "exchange": "NYSE",
-      "sector": "Banking",
-      "status": "S-1/A filed 2026-11-06",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "MFDB",
-      "company": "MFB Bancorp",
       "exchange": "NYSE",
       "sector": "—",
       "status": "S-1/A filed 2026-11-06",
