@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:13:05.039Z",
+  "generatedAt": "2027-01-01T09:37:32.647Z",
   "graduated": [
     "STRV",
     "LYCA",
@@ -7,6 +7,34 @@
     "ANDR"
   ],
   "pipeline": [
+    {
+      "ticker": "NIMU",
+      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "exchange": "NYSE",
+      "sector": "Defense",
+      "status": "S-1/A filed 2026-12-31",
+      "description": "",
+      "investors": [],
+      "competitors": [],
+      "valLow": 0.1,
+      "valHigh": 0.5,
+      "prob": 55,
+      "window": "TBD"
+    },
+    {
+      "ticker": "CNDR",
+      "company": "ConsumerDirect",
+      "exchange": "NYSE",
+      "sector": "Technology Services",
+      "status": "S-1/A filed 2026-12-31",
+      "description": "",
+      "investors": [],
+      "competitors": [],
+      "valLow": 0.1,
+      "valHigh": 0.5,
+      "prob": 55,
+      "window": "TBD"
+    },
     {
       "ticker": "RAFX",
       "company": "Rafex Gold",
@@ -190,39 +218,11 @@
       "window": "TBD"
     },
     {
-      "ticker": "NIMU",
-      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
-      "exchange": "NYSE",
-      "sector": "Defense",
-      "status": "S-1/A filed 2026-12-01",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
       "ticker": "MXRX",
       "company": "MED-X",
       "exchange": "NYSE",
       "sector": "—",
       "status": "S-1/A filed 2026-11-19",
-      "description": "",
-      "investors": [],
-      "competitors": [],
-      "valLow": 0.1,
-      "valHigh": 0.5,
-      "prob": 55,
-      "window": "TBD"
-    },
-    {
-      "ticker": "GLOH",
-      "company": "Glow Holdings",
-      "exchange": "NYSE",
-      "sector": "Software",
-      "status": "S-1/A filed 2026-11-18",
       "description": "",
       "investors": [],
       "competitors": [],
